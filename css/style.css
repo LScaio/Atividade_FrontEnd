@@ -1,0 +1,426 @@
+/* ===========================================
+   Cacá Games
+   Tema: Pixel Art / Gamer Retrô
+===========================================*/
+
+/* Fonte Pixel (Google Fonts) */
+@import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&family=VT323&display=swap');
+
+
+/* Logo da Navbar */
+
+.logo{
+
+    width: 70px;
+
+    height: 70px;
+
+    border-radius: 50%;
+
+    object-fit: cover;
+
+    margin-right: 15px;
+
+    border: 3px solid #4EC9FF;
+
+    box-shadow: 0 0 12px rgba(78, 201, 255, .6);
+
+    transition: .3s;
+
+}
+
+.logo:hover{
+
+    transform: rotate(8deg) scale(1.08);
+
+    box-shadow: 0 0 20px rgba(78, 201, 255, .9);
+
+}
+
+
+
+
+/* Reset */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+/* Body */
+
+body{
+
+    background: linear-gradient(180deg,#081229,#0b1e40,#102b5c);
+
+    min-height:100vh;
+
+    font-family:'VT323', monospace;
+
+    color:white;
+
+    background-attachment:fixed;
+
+}
+
+/* =========================
+      NAVBAR
+========================= */
+
+.navbar{
+
+    background:#081229 !important;
+
+    border-bottom:4px solid #4ec9ff;
+
+    box-shadow:0 0 20px rgba(78,201,255,.25);
+
+}
+
+.navbar-brand{
+
+    font-family:'Press Start 2P', cursive;
+
+    color:#4ec9ff !important;
+
+    font-size:18px;
+
+    letter-spacing:2px;
+
+}
+
+.nav-link{
+
+    color:#ffffff !important;
+
+    font-size:24px;
+
+    transition:.25s;
+
+}
+
+.nav-link:hover{
+
+    color:#7be0ff !important;
+
+    text-shadow:0 0 10px #4ec9ff;
+
+}
+
+/* =========================
+      CARD LOGIN
+========================= */
+
+.card{
+
+    background:#13284d;
+
+    border:4px solid #4ec9ff;
+
+    border-radius:0;
+
+    box-shadow:
+
+        0 0 0 4px #081229,
+
+        0 0 20px rgba(78,201,255,.4);
+
+    transition:.3s;
+
+}
+
+.card:hover{
+
+    transform:translateY(-8px);
+
+    box-shadow:
+
+        0 0 0 4px #081229,
+
+        0 0 35px rgba(78,201,255,.7);
+
+}
+
+/* =========================
+      TÍTULOS
+========================= */
+
+h2{
+
+    font-family:'Press Start 2P', cursive;
+
+    color:#4ec9ff;
+
+    text-align:center;
+
+    font-size:22px;
+
+    margin-bottom:20px;
+
+    text-shadow:
+
+        3px 3px 0 #081229,
+
+        0 0 10px #4ec9ff;
+
+}
+
+/* Texto */
+
+p{
+
+    font-size:28px;
+
+}
+
+/* Labels */
+
+.form-label{
+
+    font-size:28px;
+
+    color:#8ddfff;
+
+}
+
+/* =========================
+      INPUTS
+========================= */
+
+.form-control{
+
+    background:#0f203f;
+
+    border:3px solid #4ec9ff;
+
+    border-radius:0;
+
+    color:white;
+
+    font-size:28px;
+
+}
+
+.form-control:focus{
+
+    background:#0f203f;
+
+    color:white;
+
+    border-color:#7be0ff;
+
+    box-shadow:0 0 15px #4ec9ff;
+
+}
+
+/* Ícones */
+
+.input-group-text{
+
+    background:#4ec9ff;
+
+    color:#081229;
+
+    border:3px solid #4ec9ff;
+
+    border-radius:0;
+
+}
+
+/* =========================
+      CHECKBOX
+========================= */
+
+.form-check-label{
+    color: #9CCEFF;
+
+    font-size: 26px;
+
+    text-shadow: 0 0 8px rgba(156,206,255,.25);
+}
+
+.form-check-input:checked{
+
+    background:#4ec9ff;
+
+    border-color:#4ec9ff;
+
+}
+
+/* =========================
+      BOTÕES
+========================= */
+
+.btn{
+
+    font-family:'Press Start 2P', cursive;
+
+    border-radius:0;
+
+    font-size:13px;
+
+    padding:15px;
+
+}
+
+/* Entrar */
+
+.btn-success{
+
+    background:#1c74ff;
+
+    border:3px solid #4ec9ff;
+
+    color:white;
+
+}
+
+.btn-success:hover{
+
+    background:#4ec9ff;
+
+    color:#081229;
+
+    transform:scale(1.03);
+
+    box-shadow:0 0 20px #4ec9ff;
+
+}
+
+/* Limpar */
+
+.btn-outline-secondary{
+
+    border:3px solid #ffffff;
+
+    color:white;
+
+}
+
+.btn-outline-secondary:hover{
+
+    background:white;
+
+    color:#081229;
+
+}
+
+/* =========================
+      LINKS
+========================= */
+
+a{
+
+    color:#4ec9ff;
+
+    text-decoration:none;
+
+    transition:.3s;
+
+}
+
+a:hover{
+
+    color:#8ddfff;
+
+    text-shadow:0 0 10px #4ec9ff;
+
+}
+
+
+
+
+/* Subtítulos */
+.subtitulo{
+
+    color: #9CCEFF;
+
+    font-size: 26px;
+
+    text-shadow: 0 0 8px rgba(156,206,255,.25);
+
+}   
+
+
+
+/* =========================
+      FOOTER
+========================= */
+
+footer{
+
+    margin-top:50px;
+
+    background:#081229;
+
+    border-top:4px solid #4ec9ff;
+
+    box-shadow:0 -5px 15px rgba(78,201,255,.2);
+
+}
+
+footer p{
+
+    font-size:22px;
+
+}
+
+/* =========================
+      PIXEL EFFECT
+========================= */
+
+.card,
+.btn,
+.form-control,
+.input-group-text{
+
+    image-rendering:pixelated;
+
+}
+
+/* =========================
+      RESPONSIVIDADE
+========================= */
+
+@media(max-width:768px){
+
+    .navbar-brand{
+
+        font-size:14px;
+
+    }
+
+    h2{
+
+        font-size:18px;
+
+    }
+
+    .form-control{
+
+        font-size:22px;
+
+    }
+
+    .form-label{
+
+        font-size:24px;
+
+    }
+
+    .btn{
+
+        font-size:10px;
+
+    }
+
+    p{
+
+        font-size:22px;
+
+    }
+
+    
+
+}
