@@ -1,79 +1,43 @@
-// ==============================
-// Cacá Games - Script.js
-// ==============================
+const formLogin = document.getElementById("formLogin");
 
-// Espera toda a página carregar
-$(document).ready(function () {
+if (formLogin) {
 
-    // Evento ao enviar o formulário
-    $("#formLogin").submit(function (event) {
+    formLogin.addEventListener("submit", function (event) {
 
-        // Impede o envio do formulário
         event.preventDefault();
 
-        // Captura os valores
-        let email = $("#email").val().trim();
-        let senha = $("#senha").val().trim();
+        const email = document.getElementById("email").value.trim();
+        const senha = document.getElementById("senha").value.trim();
+        const mensagem = document.getElementById("mensagem");
 
-        // Verifica se os campos estão vazios
-        if (email === "" || senha === "") {
+        mensagem.innerHTML = "";
 
-            alert("Preencha todos os campos!");
-
-            return;
-        }
-
-        // Expressão regular para validar e-mail
-        let emailValido = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+        const emailValido = /^[^\s@]+@[^\s@]+\.com$/i;
 
         if (!emailValido.test(email)) {
 
-            alert("Digite um e-mail válido!");
-
-            $("#email").focus();
+            mensagem.innerHTML = "<span style='color:#ff5f5f'>Digite um e-mail válido.</span>";
 
             return;
 
         }
 
-        // Verifica tamanho da senha
-        if (senha.length < 6) {
+        if (senha.length < 8) {
 
-            alert("A senha deve possuir pelo menos 6 caracteres.");
-
-            $("#senha").focus();
+            mensagem.innerHTML = "<span style='color:#ff5f5f'>A senha deve possuir pelo menos 8 caracteres.</span>";
 
             return;
 
         }
 
-        // Login realizado
-        alert("Login realizado com sucesso! Bem-vindo à Cacá Games!");
+        mensagem.innerHTML = "<span style='color:#33ff99'>Login realizado com sucesso! Redirecionando...</span>";
+
+        setTimeout(() => {
+
+            window.location.href = "index.html";
+
+        }, 1500);
 
     });
 
-    // Evento do botão Limpar
-    $("button[type='reset']").click(function () {
-
-        alert("Campos limpos!");
-
-    });
-
-    // Efeito ao passar o mouse sobre o card
-    $(".card").hover(
-
-        function () {
-
-            $(this).css("transform", "scale(1.02)");
-
-        },
-
-        function () {
-
-            $(this).css("transform", "scale(1)");
-
-        }
-
-    );
-
-});
+}

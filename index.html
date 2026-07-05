@@ -8,6 +8,9 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <title>Cacá Games</title>
+    <!--Font Awesome icons -->
+    <link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
 
     <!-- Bootstrap -->
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
@@ -22,83 +25,117 @@
 </head>
 
 <body>
+    <button id="btnTopo">
+
+    <i class="bi bi-arrow-up"></i>
+
+</button>
 
     <!-- ==========================
-            HEADER
-    =========================== -->
+        HEADER
+========================== -->
 
-    <header>
+<header class="header">
 
-        <nav class="navbar navbar-expand-lg navbar-dark">
+    <!-- Barra Superior -->
 
-            <div class="container">
+    <div class="top-header">
 
-                <a class="navbar-brand d-flex align-items-center" href="index.html">
+        <div class="container">
 
-                    <img src="img/logo.png"
-                        alt="Logo Cacá Games"
-                        class="logo">
+            <div class="top-content">
 
-                    <span>Cacá Games</span>
+                <!-- Logo -->
+
+                <a href="index.html" class="logo">
+
+                    <img src="img/logo.png" alt="Cacá Games">
+
+                    <h1>Cacá Games</h1>
 
                 </a>
 
-                <button
-                    class="navbar-toggler"
-                    type="button"
-                    data-bs-toggle="collapse"
-                    data-bs-target="#menu">
+                <!-- Pesquisa -->
 
-                    <span class="navbar-toggler-icon"></span>
+                <div class="search-box">
 
-                </button>
+                    <input
+                        type="text"
+                        placeholder="Busque seu próximo setup...">
 
-                <div class="collapse navbar-collapse" id="menu">
+                    <button>
 
-                    <ul class="navbar-nav ms-auto">
+                        <i class="bi bi-search"></i>
 
-                        <li class="nav-item">
-                            <a class="nav-link active" href="#">Home</a>
-                        </li>
+                    </button>
 
-                        <li class="nav-item">
-                            <a class="nav-link" href="#produtos">Produtos</a>
-                        </li>
+                </div>
 
-                        <li class="nav-item">
-                            <a class="nav-link" href="#novidades">Novidades</a>
-                        </li>
+                <!-- Ícones -->
 
-                        <li class="nav-item">
-                            <a class="nav-link" href="#contato">Contato</a>
-                        </li>
+                <div class="header-icons">
 
-                        <li class="nav-item">
-                            <a class="nav-link" href="login.html">
-                                Login
-                            </a>
-                        </li>
+                    <a href="login.html">
 
-                        <li class="nav-item">
+                        <i class="bi bi-person-circle"></i>
 
-                            <a class="nav-link" href="#">
+                        <span>Entrar</span>
 
-                                <i class="bi bi-cart3 fs-4"></i>
+                    </a>
 
-                            </a>
+                    <a href="#">
 
-                        </li>
+                        <i class="bi bi-heart"></i>
 
-                    </ul>
+                    </a>
+
+                    <a href="#" class="cart">
+
+                        <i class="bi bi-cart3"></i>
+
+                        <span class="cart-count">
+
+                            2
+
+                        </span>
+
+                    </a>
 
                 </div>
 
             </div>
 
-        </nav>
+        </div>
 
-    </header>
+    </div>
 
+    <!-- Menu -->
+
+    <nav class="menu">
+
+        <div class="container">
+
+            <ul>
+
+                <li><a href="#">Home</a></li>
+
+                <li><a href="#">Produtos</a></li>
+
+                <li><a href="#">Setup Gamer</a></li>
+
+                <li><a href="#">Promoções</a></li>
+
+                <li><a href="#">Novidades</a></li>
+
+                <li><a href="#">Contato</a></li>
+
+            </ul>
+
+        </div>
+
+    </nav>
+
+</header>
 
 
     <!-- ==========================
@@ -788,7 +825,772 @@
     </div>
 
 </section>
+<!--==========================
+      CATEGORIAS
+==========================-->
 
+<section class="categorias">
+
+    <div class="container">
+
+        <div class="titulo-secao">
+
+            <h2>
+
+                <i class="bi bi-grid-fill"></i>
+
+                Categorias Gamer
+
+            </h2>
+
+            <p>
+
+                Encontre rapidamente tudo para montar seu setup.
+
+            </p>
+
+
+        </div>
+
+        <div class="row g-4">
+
+            <div class="col-lg-4 col-md-6 mb-4">
+
+                <div class="categoria-card">
+
+                    <div class="categoria-icon">
+
+                        <i class="bi bi-mouse3"></i>
+
+                    </div>
+
+                    <h3>Mouse</h3>
+
+                        <a href="produtos.html" class="categoria-link">
+        Explorar
+        <i class="bi bi-arrow-right"></i>
+    </a>
+
+                </div>
+
+            </div>
+
+            <div class="col-lg-4 col-md-6 mb-4">
+
+                <div class="categoria-card">
+
+                    <div class="categoria-icon">
+
+                        <i class="bi bi-keyboard"></i>
+
+                    </div>
+
+                    <h3>Teclados</h3>
+
+                        <a href="produtos.html" class="categoria-link">
+        Explorar
+        <i class="bi bi-arrow-right"></i>
+    </a>
+
+                </div>
+
+            </div>
+
+            <div class="col-lg-4 col-md-6 mb-4">
+
+                <div class="categoria-card">
+
+                    <div class="categoria-icon">
+
+                        <i class="bi bi-headset"></i>
+
+                    </div>
+
+                    <h3>Headsets</h3>
+
+                        <a href="produtos.html" class="categoria-link">
+        Explorar
+        <i class="bi bi-arrow-right"></i>
+    </a>
+
+                </div>
+
+            </div>
+
+            <div class="col-lg-4 col-md-6 mb-4">
+
+                <div class="categoria-card">
+
+                    <div class="categoria-icon">
+
+                        <i class="bi bi-display"></i>
+
+                    </div>
+
+                    <h3>Monitores</h3>
+
+                        <a href="produtos.html" class="categoria-link">
+        Explorar
+        <i class="bi bi-arrow-right"></i>
+    </a>
+
+                </div>
+
+            </div>
+
+            <div class="col-lg-4 col-md-6 mb-4">
+
+                <div class="categoria-card">
+
+                    <div class="categoria-icon">
+
+                        <i class="fa-solid fa-chair"></i>
+
+                    </div>
+
+                    <h3>Cadeiras</h3>
+
+                        <a href="produtos.html" class="categoria-link">
+        Explorar
+        <i class="bi bi-arrow-right"></i>
+    </a>
+
+                </div>
+
+            </div>
+
+            <div class="col-lg-4 col-md-6 mb-4">
+
+                <div class="categoria-card">
+
+                    <div class="categoria-icon">
+
+                        <i class="bi bi-pc-display"></i>
+
+                    </div>
+
+                    <h3>PC Gamer</h3>
+
+                        <a href="produtos.html" class="categoria-link">
+        Explorar
+        <i class="bi bi-arrow-right"></i>
+    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ==========================
+      BANNER PROMOCIONAL
+========================== -->
+
+<section class="banner-promocional">
+
+    <img src="img/banner-promocional.png" alt="Promoção de Férias">
+
+    <div class="painel-banner painel-esquerdo">
+
+    <i class="bi bi-fire"></i>
+
+    <h3>
+        VER<br>
+        OFERTAS
+    </h3>
+
+    <p>
+        Até <span>40% OFF</span><br>
+        nos produtos gamers.
+    </p>
+
+    <div class="linha-banner"></div>
+
+    <a href="#" class="btn-banner-promocao">
+        Aproveitar
+        <i class="bi bi-arrow-right"></i>
+    </a>
+
+</div>
+
+
+    <div class="painel-banner painel-direito">
+
+    <i class="bi bi-cart3"></i>
+
+    <h3>
+        MONTE<br>
+        SEU SETUP
+    </h3>
+
+    <p>
+        Escolha seus componentes<br>
+        e monte seu PC Gamer.
+    </p>
+
+    <div class="linha-banner"></div>
+
+    <a href="#" class="btn-banner-promocao">
+        Comprar
+        <i class="bi bi-arrow-right"></i>
+    </a>
+
+</div>
+
+</section>
+
+<!-- ==========================
+      satup-builder
+========================== -->
+<section class="setup-builder">
+
+    <div class="container">
+
+        <div class="titulo-setup">
+
+            <h2>
+                <i class="bi bi-pc-display"></i>
+                Monte seu Setup
+            </h2>
+
+            <p>
+                Escolha um setup pronto ou personalize o seu.
+            </p>
+
+        </div>
+
+        <div class="row gy-4">
+
+            <!-- Setup Econômico -->
+
+            <div class="col-lg-3 col-md-6">
+
+                <div class="setup-card">
+
+                    <div class="setup-topo setup-blue">
+
+                        <i class="bi bi-controller"></i>
+
+                        <h3>Econômico</h3>
+
+                    </div>
+
+                    <ul>
+
+                        <li>Ryzen 5 5600</li>
+
+                        <li>RTX 4060</li>
+
+                        <li>16GB DDR4</li>
+
+                        <li>SSD 1TB NVMe</li>
+
+                    </ul>
+
+                    <div class="setup-preco">
+
+                        R$ 4.999
+
+                    </div>
+
+                    <a href="#" class="setup-btn">
+
+                        Montar
+
+                        <i class="bi bi-arrow-right"></i>
+
+                    </a>
+
+                </div>
+
+            </div>
+
+            <!-- Gamer -->
+
+            <div class="col-lg-3 col-md-6">
+
+                <div class="setup-card">
+
+                    <div class="setup-topo setup-green">
+
+                        <i class="bi bi-lightning-charge-fill"></i>
+
+                        <h3>Gamer Pro</h3>
+
+                    </div>
+
+                    <ul>
+
+                        <li>Ryzen 7 9700X</li>
+
+                        <li>RTX 5070</li>
+
+                        <li>32GB DDR5</li>
+
+                        <li>SSD 2TB</li>
+
+                    </ul>
+
+                    <div class="setup-preco">
+
+                        R$ 8.499
+
+                    </div>
+
+                    <a href="#" class="setup-btn">
+
+                        Montar
+
+                        <i class="bi bi-arrow-right"></i>
+
+                    </a>
+
+                </div>
+
+            </div>
+
+            <!-- Premium -->
+
+            <div class="col-lg-3 col-md-6">
+
+                <div class="setup-card">
+
+                    <div class="setup-topo setup-purple">
+
+                        <i class="bi bi-gem"></i>
+
+                        <h3>Premium</h3>
+
+                    </div>
+
+                    <ul>
+
+                        <li>Ryzen 9 9950X</li>
+
+                        <li>RTX 5090</li>
+
+                        <li>64GB DDR5</li>
+
+                        <li>SSD 4TB</li>
+
+                    </ul>
+
+                    <div class="setup-preco">
+
+                        R$ 15.990
+
+                    </div>
+
+                    <a href="#" class="setup-btn">
+
+                        Montar
+
+                        <i class="bi bi-arrow-right"></i>
+
+                    </a>
+
+                </div>
+
+            </div>
+
+            <!-- Extremo -->
+
+            <div class="col-lg-3 col-md-6">
+
+                <div class="setup-card">
+
+                    <div class="setup-topo setup-red">
+
+                        <i class="bi bi-rocket-takeoff-fill"></i>
+
+                        <h3>Extremo</h3>
+
+                    </div>
+
+                    <ul>
+
+                        <li>Ryzen Threadripper</li>
+
+                        <li>RTX 5090 OC</li>
+
+                        <li>128GB DDR5</li>
+
+                        <li>SSD 8TB</li>
+
+                    </ul>
+
+                    <div class="setup-preco">
+
+                        Sob Consulta
+
+                    </div>
+
+                    <a href="#" class="setup-btn">
+
+                        Montar
+
+                        <i class="bi bi-arrow-right"></i>
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+                                <!-- ==========================
+      MARCAS PARCEIRAS
+========================== -->
+ <section class="marcas">
+
+    <div class="container">
+
+        <div class="titulo-marcas">
+
+            <h2>
+
+                <i class="bi bi-stars"></i>
+
+                Marcas Parceiras
+
+            </h2>
+
+            <p>
+
+                Equipamentos das maiores marcas do universo gamer.
+
+            </p>
+
+        </div>
+
+        <div class="marcas-grid">
+
+            <a href="#" class="marca-item">
+                <img src="img/logitech.png" alt="Logitech">
+            </a>
+
+            <a href="#" class="marca-item">
+                <img src="img/hyperx.png" alt="HyperX">
+            </a>
+
+            <a href="#" class="marca-item">
+                <img src="img/corsair.png" alt="Corsair">
+            </a>
+
+            <a href="#" class="marca-item">
+                <img src="img/redragon.png" alt="Redragon">
+            </a>
+
+            <a href="#" class="marca-item">
+                <img src="img/asus.png" alt="Asus">
+            </a>
+
+            <a href="#" class="marca-item">
+                <img src="img/msi.png" alt="MSI">
+            </a>
+
+            <a href="#" class="marca-item">
+                <img src="img/razer.png" alt="Razer">
+            </a>
+
+            <a href="#" class="marca-item">
+                <img src="img/kingston.png" alt="Kingston">
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+<section class="avaliacoes">
+
+    <div class="container">
+
+        <div class="titulo-secao">
+
+            <h2>
+                <i class="bi bi-chat-square-heart-fill"></i>
+                Avaliações dos Clientes
+            </h2>
+
+            <p>
+                Veja o que nossos clientes estão dizendo sobre a Cacá Games.
+            </p>
+
+        </div>
+
+        <div class="row g-4">
+
+            <!-- Avaliação 1 -->
+            <div class="col-lg-4 col-md-6">
+
+                <div class="avaliacao-card">
+
+                    <div class="estrelas">
+                        ★★★★★
+                    </div>
+
+                    <p>
+                        "Chegou antes do prazo e muito bem embalado.
+                        Recomendo!"
+                    </p>
+
+                    <div class="cliente">
+
+                        <img src="img/clientes/joao.png" alt="Cliente">
+
+                        <div>
+
+                            <h4>João Silva</h4>
+
+                            <span>Cliente desde 2025</span>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- Avaliação 2 -->
+            <div class="col-lg-4 col-md-6">
+
+                <div class="avaliacao-card">
+
+                    <div class="estrelas">
+                        ★★★★★
+                    </div>
+
+                    <p>
+                        "Produtos originais e excelente atendimento.
+                        Comprarei novamente."
+                    </p>
+
+                    <div class="cliente">
+
+                        <img src="img/clientes/maria.png" alt="Cliente">
+
+                        <div>
+
+                            <h4>Maria Oliveira</h4>
+
+                            <span>Compra Verificada</span>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- Avaliação 3 -->
+            <div class="col-lg-4 col-md-6">
+
+                <div class="avaliacao-card">
+
+                    <div class="estrelas">
+                        ★★★★★
+                    </div>
+
+                    <p>
+                        "Meu setup ficou incrível. Voltarei a comprar e indicar
+                        para meus amigos."
+                    </p>
+
+                    <div class="cliente">
+
+                        <img src="img/clientes/lucas.png" alt="Cliente">
+
+                        <div>
+
+                            <h4>Lucas Santos</h4>
+
+                            <span>Compra Verificada</span>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<footer class="footer">
+
+    <div class="container">
+
+        <div class="row gy-5">
+
+            <!-- Logo -->
+
+            <div class="col-lg-4">
+
+                <div class="footer-logo">
+
+                    <img src="img/logo.png" alt="Cacá Games">
+
+                    <h3>Cacá Games</h3>
+
+                    <p>
+                        Sua loja gamer com os melhores periféricos,
+                        hardware e setups para elevar seu nível.
+                    </p>
+
+                    <div class="footer-social">
+
+                        <a href="#"><i class="bi bi-instagram"></i></a>
+
+                        <a href="#"><i class="bi bi-facebook"></i></a>
+
+                        <a href="#"><i class="bi bi-twitter-x"></i></a>
+
+                        <a href="#"><i class="bi bi-youtube"></i></a>
+
+                        <a href="#"><i class="bi bi-discord"></i></a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- Navegação -->
+
+            <div class="col-lg-2 col-md-4">
+
+                <h4>Navegação</h4>
+
+                <ul>
+
+                    <li><a href="#">Home</a></li>
+
+                    <li><a href="#">Produtos</a></li>
+
+                    <li><a href="#">Novidades</a></li>
+
+                    <li><a href="#">Promoções</a></li>
+
+                    <li><a href="#">Contato</a></li>
+
+                </ul>
+
+            </div>
+
+            <!-- Categorias -->
+
+            <div class="col-lg-2 col-md-4">
+
+                <h4>Categorias</h4>
+
+                <ul>
+
+                    <li><a href="#">Mouse</a></li>
+
+                    <li><a href="#">Teclados</a></li>
+
+                    <li><a href="#">Headsets</a></li>
+
+                    <li><a href="#">Monitores</a></li>
+
+                    <li><a href="#">PC Gamer</a></li>
+
+                </ul>
+
+            </div>
+
+            <!-- Atendimento -->
+
+            <div class="col-lg-4">
+
+                <h4>Atendimento</h4>
+
+                <p>
+
+                    <i class="bi bi-envelope-fill"></i>
+
+                    cacagames@gmail.com
+
+                </p>
+
+                <p>
+
+                    <i class="bi bi-whatsapp"></i>
+
+                    (61) 99162-6551
+
+                </p>
+
+                <p>
+
+                    <i class="bi bi-geo-alt-fill"></i>
+
+                    Brasília • DF
+
+                </p>
+
+
+
+            </div>
+
+        </div>
+
+        <hr>
+
+        <div class="footer-bottom">
+
+            <p>
+
+                © 2026 Cacá Games • Todos os direitos reservados.
+
+            </p>
+
+            <div class="selos">
+
+                <span>
+
+                    <i class="bi bi-shield-check"></i>
+
+                    Compra Segura
+
+                </span>
+
+                <span>
+
+                    <i class="bi bi-lock-fill"></i>
+
+                    SSL Protegido
+
+                </span>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</footer>
+<!-- JQuery -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+<!-- JavaScript -->
+    <script src="js/script-home.js"></script>
 
     <!-- Bootstrap -->
 
